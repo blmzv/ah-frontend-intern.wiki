@@ -1,3 +1,5 @@
+![](https://github.com/Bolmazov/ah-frontend-intern/blob/master/img02.png)
+
 Привет! 
 Вот ресурсы, которые помогут тебе стать frontend-интерном в AmazingHiring:
 1. [Описание стажировки](https://github.com/Bolmazov/ah-frontend-intern/wiki/Описание-стажировки) (желательно ознакомиться)
