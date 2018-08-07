@@ -1,1 +1,1 @@
-![](https://github.com/Bolmazov/ah-frontend-intern/blob/master/img02.png)
+
