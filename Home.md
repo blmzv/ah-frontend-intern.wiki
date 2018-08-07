@@ -1,4 +1,4 @@
-![](https://github.com/Bolmazov/ah-frontend-intern/blob/master/img02.png)
+![](https://github.com/Bolmazov/ah-frontend-intern/blob/master/img01.png)
 
 Привет! 
 Вот ресурсы, которые помогут тебе стать frontend-интерном в AmazingHiring:
