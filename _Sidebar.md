@@ -1,1 +1,1 @@
-[**Опросник кандидатов**](https://forms.gle/HSdic9PW7VjVHyFx8)
+[**Опросник кандидатов**](https://docs.google.com/forms/d/e/1FAIpQLScUMOoYJWS56WDnm35crkoDzBMYDqOTUAfI0QCFP8IVz4VkNQ/viewform?usp=sf_link)
