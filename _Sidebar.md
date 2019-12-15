@@ -1,1 +1,1 @@
-(Опросник кандидатов)[https://forms.gle/3RLpHvd273uqhSAR9]
+[**Опросник кандидатов**](https://forms.gle/3RLpHvd273uqhSAR9)
