@@ -1,4 +1,4 @@
-![](img02.png)
+![](https://github.com/blmzv/ah-frontend-intern/blob/master/img01.png)
 
 ## Чем является AmazingHiring для клиентов?	
 AmazingHiring - это поисковая платформа для рекрутмента. Она анализирует информацию о людях на основе открытых данных, собираемых со множества источников (GitHub, BitBucket, Stackoverflow, Kaggle, Linkedin, Facebook, Twitter, etc) и позволяет находить IT и Digital специалистов сразу по множеству критериев. 
